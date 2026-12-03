@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>10xLearn — Learn Without Limits</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f6f7fb;color:#172033}
+header{background:#171d35;color:white;padding:22px}
+header h1{margin:0;font-size:27px}
+header p{color:#cbd2e8}
+nav{display:flex;gap:10px;flex-wrap:wrap;padding:15px;background:white}
+button{border:0;border-radius:9px;padding:12px 16px;background:#e9edff;color:#293b91;font-weight:bold;cursor:pointer}
+main{max-width:1000px;margin:auto;padding:22px}
+.hero{background:linear-gradient(120deg,#263b91,#7356d9);color:white;padding:30px;border-radius:18px}
+.hero h2{font-size:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px;margin-top:20px}
+.card{background:white;padding:20px;border-radius:14px;box-shadow:0 3px 15px #0000000c}
+.card h3{margin-top:0}
+section{margin-top:30px}
+input,textarea,select{width:100%;padding:13px;border:1px solid #ccd1df;border-radius:9px;margin:9px 0;font:inherit}
+textarea{min-height:130px}
+.primary{background:#5545c5;color:white}
+#result{white-space:pre-wrap;background:white;padding:15px;border-radius:10px;margin-top:12px}
+footer{text-align:center;padding:25px;color:#687087}
+</style>
+</head>
+<body>
+
+<header>
+<h1>⚡ 10xLearn</h1>
+<p>Learn smarter. Build skills. Achieve more.</p>
+</header>
+
+<nav>
+<button onclick="show('home')">Home</button>
+<button onclick="show('skills')">Skills Library</button>
+<button onclick="show('school')">School Learning</button>
+<button onclick="show('tutor')">AI Doubt Solver</button>
+<button onclick="show('generator')">Study Generator</button>
+</nav>
+
+<main>
+<div id="home">
+<div class="hero">
+<h2>Your Learning Journey Starts Here.</h2>
+<p>One platform for school learning, professional skills and smarter revision.</p>
+<button onclick="show('school')">Explore Learning</button>
+</div>
+<div class="grid">
+<div class="card"><h3>📚 School Learning</h3><p>Explore CBSE Classes 6–12 and school subjects.</p><button onclick="show('school')">Explore</button></div>
+<div class="card"><h3>🚀 Skills Library</h3><p>Discover professional and practical skills.</p><button onclick="show('skills')">Explore</button></div>
+<div class="card"><h3>🤖 AI Doubt Solver</h3><p>Get help understanding difficult topics.</p><button onclick="show('tutor')">Open Tutor</button></div>
+<div class="card"><h3>✨ Study Generator</h3><p>Turn accessible video transcripts into study materials.</p><button onclick="show('generator')">Generate</button></div>
+</div>
+</div>
+
+<div id="skills" hidden>
+<h2>Skills Library</h2>
+<div class="grid">
+<div class="card">Artificial Intelligence</div>
+<div class="card">Business & Entrepreneurship</div>
+<div class="card">Finance Education</div>
+<div class="card">Communication</div>
+<div class="card">Programming</div>
+<div class="card">Design & Creativity</div>
+</div>
+</div>
+
+<div id="school" hidden>
+<h2>School Learning</h2>
+<p>Select your CBSE class.</p>
+<select id="classSelect">
+<option>Class 6</option><option>Class 7</option>
+<option>Class 8</option><option>Class 9</option>
+<option>Class 10</option><option>Class 11</option>
+<option>Class 12</option>
+</select>
+<select id="subjectSelect">
+<option>Science</option><option>Mathematics</option>
+<option>English</option><option>Social Science</option>
+<option>Hindi</option>
+</select>
+<p>Chapter learning and AI explanations will be added in the next development stage.</p>
+</div>
+
+<div id="tutor" hidden>
+<h2>AI Doubt Solver</h2>
+<textarea id="question" placeholder="Type your question here..."></textarea>
+<button class="primary" onclick="alert('AI connection will be added in the next development stage.')">Ask AI</button>
+</div>
+
+<div id="generator" hidden>
+<h2>YouTube Study Generator</h2>
+<input id="video" placeholder="Paste your YouTube video link">
+<textarea id="transcript" placeholder="Paste the video transcript here if available..."></textarea>
+<button class="primary" onclick="alert('Secure AI generation will be connected in the next development stage.')">Generate Study Material</button>
+<p>Transcript access depends on video availability. You can paste transcript text manually.</p>
+</div>
+</main>
+
+<footer>10xLearn · Free Learning for Everyone</footer>
+
+<script>
+function show(id){
+['home','skills','school','tutor','generator'].forEach(x=>{
+document.getElementById(x).hidden=x!==id;
+});
+window.scrollTo(0,0);
+}
+</script>
+</body>
+  </html>
